@@ -2,7 +2,7 @@
 
 <img width="100%" src="banner.svg" alt="技术派罗恩" />
 
-📍 苏州 · 🎓 专升本 → 苏州大学（计算机科班）· 💬 聊 AI 实战、全栈工程、工程师搞钱 · 🌐 [luoruihuan.top](https://luoruihuan.top)
+📍 苏州 · 🎓 苏州大学（计算机信息）· 💬 聊 AI 实战、全栈工程、工程师搞钱 · 🌐 [luoruihuan.top](https://luoruihuan.top)
 
 </div>
 
